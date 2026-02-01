@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Dashboard</title>
+   <link rel="stylesheet" href="css/dashboard.css" />
+</head>
+<body>
+<section class="header">
+        <nav>
+            <a href="index.html"><img src="/img/logo.png"></a>
+            <div class="nav-links" id="navLinks">
+                <i class='bxr  bx-x' id="close-icon" onclick="hideMenu()"></i>
+                <ul> 
+                    <li><a href="dashboard.html" style="color: orange;">My 
+                      Account
+                    </a></li>                    
+                    <li><a href="listings.html">Explore Pets</a></li>
+                    <li><a href="#" id="logoutBtn">Logout</a></li>
+                </ul>
+            </div>
+            <i class='bxr  bx-menu' id="menu-icon" onclick="showMenu()"></i>
+        </nav>
+        
+    </section>
+<h1>Dashboard</h1>
+<p id="welcome"></p>
+
+<section class="dashboard-top">
+
+  
+  <div class="user-card">
+    <h2>User Information</h2>
+    <p><strong>Name:</strong> <span id="userName"></span></p>
+    <p><strong>Email:</strong> <span id="userEmail"></span></p>
+    <p><strong>Phone:</strong> <span id="phone"></span></p>
+    <p><strong>City:</strong> <span id="userCity"></span></p>
+  </div>
+
+
+  <div class="form-card">
+    <h2>Add Pet Listing</h2>
+
+    <form id="petForm" enctype="multipart/form-data">
+      <input type="text" id="petName" placeholder="Pet name" required />
+
+      <select id="petType" required>
+        <option value="">Select type</option>
+        <option value="dog">Dog 🐶</option>
+        <option value="cat">Cat 😸</option>
+        <option value="cat">Job 💪</option>
+        <option value="other">Other</option>
+      </select>
+
+      <select id="petAge" required>
+      <option value="">Select age</option>
+      <option value="1">1</option>
+      <option value="2">2</option>
+      <option value="3">3</option>
+      <option value="4">4</option>
+      <option value="5">5</option>
+      <option value="6">6</option>
+      <option value="7">7</option>
+      <option value="8">8</option>
+      <option value="9">9</option>
+      <option value="10">10</option>
+      <option value="10+">10+</option>
+       </select>
+
+      <select id="petGender">
+       <option value="">Select gender</option>
+       <option value="male">Male</option>
+       <option value="female">Female</option>
+      </select>
+
+      <input type="text" id="petPhone" placeholder="Phone number" required />
+      <textarea id="petDescription" placeholder="Description"></textarea>
+
+      <input type="file" id="petImage" accept="image/*" />
+
+      <button type="submit">Add Listing</button>
+    </form>
+
+    <p id="petMessage"></p>
+  </div>
+
+</section>
+
+
+<section class="my-listings-section">
+  <h2>My Pet Listings</h2>
+  <p class="section-desc">
+    Here you can see and manage the pet listings you have added.
+  </p>
+
+  <div id="myListings" class="listings"></div>
+</section>
+
+<p id="petMessage"></p>
+
+<script src="/js/dashboard.js"></script>
+</body>
+</html>

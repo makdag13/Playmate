@@ -1,0 +1,141 @@
+/* ===== RESET & BASE ===== */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background-color: #f6f6f6;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* ===== HEADER / NAV ===== */
+.header {
+    height: 15vh;
+  background: linear-gradient(rgba(4, 9, 30, 0.7), rgba(4, 9, 30, 0.7)),
+    url("/img/39dde9c3-0dac-421d-89e6-2d096e3d7c8f.png");
+  background-size: cover;
+  background-position: center;
+  padding-bottom: 30px;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 6%;
+}
+
+nav img {
+  width: 120px;
+}
+.nav-links {
+    flex: 1;
+    text-align: right;
+    margin-top: 5vh;
+    
+}
+
+.nav-links ul {
+  list-style: none;
+}
+
+.nav-links ul li {
+  display: inline-block;
+  margin-left: 20px;
+}
+
+.nav-links ul li a {
+  text-decoration: 0;
+    color: #fff;
+    font-size: clamp(1rem, 1.8vw, 1.8rem);
+}
+
+.nav-links ul li a:hover {
+  border-bottom: 2px solid #ff914d;
+}
+
+
+form {
+  max-width: 500px;
+  margin-top: 200px;
+  background: white;
+  padding: 20px 10px 60px 10px;
+  border-radius: 5px;
+}
+
+input, button {
+  width: 100%;
+  margin-bottom: 10px;
+  padding: 8px;
+}
+
+button {
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+#message {
+  text-align: center;
+  margin-top: 10px;
+}
+main{
+    display: grid;
+    grid-template-columns: 2fr 1fr 2fr ;
+    grid-template-rows: 1fr ;
+    grid-template-areas:
+     "left pets right"      
+}
+.left{
+grid-area: left;
+max-width: 600px;
+margin:0 auto;
+padding: 10px 15px;
+}
+.right{
+  grid-area: right;
+  max-width: 600px;
+  margin:0 auto;
+  padding: 10px 15px;
+}
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 32px;
+    }
+
+ 
+    .feature-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 32px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      
+    }
+
+    .feature-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 20px 40px rgba(0,0,0,0.06);
+    }
+
+    .feature-card h3 {
+      font-size: 1.25rem;
+      margin-bottom: 12px;
+      color: var(--primary);
+    }
+
+    .feature-card p {
+      color: var(--text-light);
+      font-size: 0.95rem;
+    }
+   .index_img{
+    max-width: 100%;
+    margin: 0 auto;
+    display: block;
+    border-radius: 5px;
+    }

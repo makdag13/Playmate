@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Pet Listings</title>
+  <link rel="stylesheet" href="css/listing.css" />
+</head>
+<body>
+<section class="header">
+        <nav>
+            <a href="index.html"><img src="/img/logo.png"></a>
+            <div class="nav-links" id="navLinks">
+                <i class='bxr  bx-x' id="close-icon" onclick="hideMenu()"></i>
+                <ul>
+                    <li><a href="dashboard.html">My 
+                      Account
+                    </a></li>                   
+                    <li><a href="listings.html" style="color: orange;">Explore Pets</a></li>
+                    <li><a href="#" id="logoutBtn">Logout</a></li>
+                </ul>
+            </div>
+            <i class='bxr  bx-menu' id="menu-icon" onclick="showMenu()"></i>
+        </nav>
+        
+  </section>
+  <div class="explore-content">
+ <section class="filter-bar">
+  <h2>Types</h2>
+  <select id="filterType">
+    <option value="">All Types</option>
+    <option value="dog">Dog</option>
+    <option value="cat">Cat</option>
+    <option value="other">Other</option>
+  </select>
+
+  <h2>Age</h2>
+  <select id="filterAge">
+    <option value="">All Ages</option>
+    <option value="1">Up to 1 year</option>
+    <option value="3">Up to 3 years</option>
+    <option value="5">Up to 5 years</option>
+    <option value="10">Up to 10 years</option>
+  </select>
+
+  <h2>City</h2>
+  <select id="filterCity">
+    <option value="">All Cities</option>
+    <!-- JS dolduracak -->
+  </select>
+
+  <button id="applyFilters">Apply Filters</button>
+</section>
+
+<section class="pets">
+  <div id="listings" class="listings"></div>
+</div>
+</section>
+  <script src="js/listings.js"></script>
+</body>
+</html>

@@ -1,0 +1,268 @@
+/* ===== RESET & BASE ===== */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background-color: #f6f6f6;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* ===== HEADER / NAV ===== */
+.header {
+    height: 15vh;
+  background: linear-gradient(rgba(4, 9, 30, 0.7), rgba(4, 9, 30, 0.7)),
+    url("/img/39dde9c3-0dac-421d-89e6-2d096e3d7c8f.png");
+  background-size: cover;
+  background-position: center;
+  padding-bottom: 30px;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 6%;
+}
+
+nav img {
+  width: 120px;
+}
+.nav-links {
+    flex: 1;
+    text-align: right;
+    margin-top: 5vh;
+    
+}
+
+.nav-links ul {
+  list-style: none;
+}
+
+.nav-links ul li {
+  display: inline-block;
+  margin-left: 20px;
+}
+
+.nav-links ul li a {
+  text-decoration: 0;
+    color: #fff;
+    font-size: clamp(1rem, 1.8vw, 1.8rem);
+}
+
+.nav-links ul li a:hover {
+  border-bottom: 2px solid #ff914d;
+}
+
+/* ===== PAGE TITLES ===== */
+h1 {
+  text-align: center;
+  margin: 30px 0 10px;
+}
+
+#welcome {
+  text-align: center;
+  color: #666;
+  margin-bottom: 30px;
+}
+
+/* ===== ADD LISTING FORM ===== */
+form#petForm {
+  max-width: 500px;
+  background: #fff;
+  margin: 0 auto 40px;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+form#petForm h2 {
+  margin-bottom: 15px;
+}
+
+form#petForm input,
+form#petForm select,
+form#petForm textarea,
+form#petForm button {
+  width: 100%;
+  margin-bottom: 12px;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+form#petForm textarea {
+  resize: vertical;
+  min-height: 80px;
+}
+
+form#petForm button {
+  background-color: #ff914d;
+  color: white;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+form#petForm button:hover {
+  background-color: #e97c35;
+}
+
+#petMessage {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #2e7d32;
+}
+/* ===== USER INFO CARD ===== */
+.user-info-section {
+  max-width: 800px;
+  margin: 0 auto 40px;
+  padding: 0 20px;
+  gap: 15px;
+}
+
+.user-card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 20px 25px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.user-card h2 {
+  margin-bottom: 15px;
+  color: #ff914d;
+}
+
+.user-card p {
+  margin-bottom: 8px;
+  font-size: 0.95rem;
+  color: #444;
+}
+
+.user-card strong {
+  color: #222;
+}
+
+/* ===== MY LISTINGS SECTION ===== */
+.my-listings-section {
+  max-width: 1200px;
+  margin: 0 auto 60px;
+  padding: 0 20px;
+}
+
+.my-listings-section h2 {
+  text-align: center;
+  margin-bottom: 5px;
+}
+
+.section-desc {
+  text-align: center;
+  color: #777;
+  margin-bottom: 30px;
+}
+
+/* ===== LISTINGS GRID ===== */
+.listings {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 25px;
+}
+
+/* ===== LISTING CARD ===== */
+.listing-card {
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.listing-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.listing-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.listing-card .card-content {
+  padding: 15px;
+}
+
+.listing-card h3 {
+  margin-bottom: 5px;
+}
+
+.listing-card p {
+  font-size: 0.9rem;
+  color: #555;
+}
+
+/* ===== DELETE BUTTON ===== */
+.delete-btn {
+  margin-top: 10px;
+  width: 100%;
+  padding: 8px;
+  background-color: #f44336;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  bottom: 10px;
+}
+
+.delete-btn:hover {
+  background-color: #d32f2f;
+}
+/* ===== DASHBOARD TOP ROW (USER INFO + FORM SIDE BY SIDE) ===== */
+
+.dashboard-top {
+  max-width: 1200px;
+  margin: 40px auto 50px;
+  padding: 0 20px;
+
+  display: grid;
+  grid-template-columns: 1fr 1.3fr;
+  gap: 30px;
+  align-items: flex-start;
+}
+
+/* Override: form artık ortalanmasın */
+.dashboard-top form#petForm {
+  max-width: 100%;
+  margin: 0;
+}
+
+/* User card zaten var ama grid uyumu için güçlendiriyoruz */
+.dashboard-top .user-card {
+  height: 90%;
+  margin-top: 8%;
+}
+
+/* ===== RESPONSIVE OVERRIDE ===== */
+@media (max-width: 900px) {
+  .dashboard-top {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  nav {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  form#petForm {
+    margin: 0 15px 40px;
+  }
+}

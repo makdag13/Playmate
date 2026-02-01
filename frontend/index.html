@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Pet Social App</title>
+  <link rel="stylesheet" href="css/index.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href='https://cdn.boxicons.com/fonts/basic/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.6.0/css/fontawesome.min.css"
+        integrity="sha384-NvKbDTEnL+A8F/AA5Tc5kmMLSJHUO868P+lDtTpJIeQdGYaUIuLr4lVGOEA1OcMy" crossorigin="anonymous">
+
+</head>
+<body>
+       <section class="header">
+        <nav>
+
+            <a href="index.html"><img src="/img/logo.png"></a>
+            <div class="nav-links" id="navLinks">
+                <i class='bxr  bx-x' id="close-icon" onclick="hideMenu()"></i>
+                <ul>
+                    <li><a href="index.html" style="color: orange;">Home</a></li>
+                    <li><a href="register.html">Register</a></li>
+                    <li><a href="login.html">Login</a></li>
+                </ul>
+            </div>
+            <i class='bxr  bx-menu' id="menu-icon" onclick="showMenu()"></i>
+        </nav>
+        <div class="text-box">
+            <h1> Happy Pets Start With Playmates.</h1>
+            <p>Safe, fun, and meaningful connections for happy pets.</p>
+            <a href="#" id="playmateBtn" class="hero-btn disabled">
+            Look for Playmate !!
+            </a>
+
+        </div>
+
+    </section>
+     <div id="authNotice" class="auth-notice" style="display: none;">
+  <p>You need an account to find playmates for your pet 🐾</p>
+  <div class="auth-actions">
+    <a href="login.html" class="auth-btn login-btn">Login</a>
+    <a href="register.html" class="auth-btn register-btn">Register</a>
+  </div>
+</div>
+
+  <!-- MAIN CONTENT -->
+  <main class="home-container">
+      <section class="container">
+    <div class="section-header">
+      <h2>Everything Your Pet Needs to Play & Connect</h2>
+      
+      <p>
+        A social platform designed to help pets find playmates and owners build
+        meaningful connections — all in one place.
+      </p>
+    </div>
+
+    <div class="features-grid">
+
+      <div class="feature-card">
+        <h3>Pet Profiles</h3>
+        <img src="/img/index_img1.jpg" alt="matching_img" class="index_img">
+        <p>
+          Create a profile that truly represents your pet. Add photos, age, breed,
+          energy level, and play preferences to help find the perfect match.
+        </p>
+      </div>
+
+      <div class="feature-card">
+        <h3>Smart Playmate Matching</h3>
+        <img src="/img/index_img3.jpg" alt="matching_img" class="index_img">
+        <p>
+          Discover compatible playmates based on personality, energy levels, and
+          preferences — making playtime safer and more fun.
+        </p>
+      </div>
+
+      <div class="feature-card">
+        <h3>Location-Based Discovery</h3>
+        <img src="/img/index_img4.jpg" alt="matching_img" class="index_img">
+        <p>
+          Find nearby pets, owners, and play spots around you. Great connections
+          start close to home.
+        </p>
+      </div>
+       <div class="feature-card">
+        <h3>Job Offer</h3>
+        <img src="/img/index_img7.jpg" alt="matching_img" class="index_img">
+        
+        <p>
+          Looking for a trusted dog walker or someone who truly cares? Join a community where pets meet real companions. Safe walks, warm hearts, and happy tails—every day.
+        </p>
+      </div>
+      <div class="feature-card">
+        <h3>Playdate Planning</h3>
+        <img src="/img/index_img5.jpg" alt="matching_img" class="index_img">
+        <p>
+          Easily organize playdates by choosing a time and place — from spontaneous
+          meetups to planned activities.
+        </p>
+      </div>
+
+      <div class="feature-card">
+        <h3>Social Feed</h3>
+        <img src="/img/index_img6.jpg" alt="matching_img" class="index_img">
+        <p>
+          Share photos and videos, explore joyful moments from other pets, and be
+          part of a friendly pet-loving community.
+        </p>
+      </div>
+
+      <div class="feature-card">
+        <h3>Trust & Safety</h3>
+        <img src="/img/index_img9.jpg" alt="matching_img" class="index_img">
+        <p>
+          Verified profiles, reporting tools, and clear community guidelines help
+          keep everyone safe and comfortable.
+        </p>
+      </div>
+
+      <div class="feature-card">
+        <img src="/img/index_img10.jpg" alt="matching_img" class="index_img">
+        <h3>Multiple Pets</h3>
+        <p>
+          Manage multiple pet profiles under one account and find playmates for
+          each of them with ease.
+        </p>
+      </div>
+
+    </div>
+
+    <div class="cta">
+      <h3>Ready to Find the Perfect Playmate?</h3>
+      <p>Join a growing community where pets play more and owners connect better.</p>
+      <button><a href="register.html" class="btn primary">Create Account</a></button>
+    </div>
+  </section>
+  </main>
+   <script src="js/index.js"></script>
+  <!-- FOOTER -->
+   <section class="footer">
+        <p>&copy; © 2026 Pet Social App</p>
+        <div class="icons">
+            <i class="fa-brands fa-facebook"></i>
+            <i class="fa-brands fa-instagram"></i>
+            <i class="fa-brands fa-x-twitter"></i>
+        </div>
+    </section>
+    <script src="https://kit.fontawesome.com/8d2e41c33b.js" crossorigin="anonymous"></script>
+</body>
+</html>
